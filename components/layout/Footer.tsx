@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Share2, Link2, Globe, Video, Mail, Phone, MapPin, MessageCircle } from "lucide-react";
 import { Container } from "@/components/layout/Container";
+import { Logo } from "@/components/layout/Logo";
 import {
   footerQuickLinks,
   footerStudentLinks,
@@ -22,9 +23,7 @@ export function Footer() {
       <Container className="py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-1">
-            <Link href="/" className="text-2xl font-extrabold">
-              <span className="gradient-text">IN</span>10
-            </Link>
+            <Logo imageClassName="h-9 max-w-[150px] md:h-10 md:max-w-[170px]" />
             <p className="mt-4 text-sm leading-relaxed text-muted">
               Empowering students with global internship opportunities through
               international exposure, professional training and career

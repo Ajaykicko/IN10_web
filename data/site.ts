@@ -10,12 +10,12 @@ export const siteConfig = {
   whatsapp: "+91 89255 17562",
   location: "Chennai, Tamil Nadu",
   workingHours: "Mon – Sat, 10:00 AM – 6:00 PM IST",
-  /** Replace by uploading your logo to public/images/logo.png */
+  /** Brand logo at public/images/logo.png */
   logo: {
     src: "/images/logo.png",
     alt: "IN10 – International Internship",
-    width: 140,
-    height: 40,
+    width: 1942,
+    height: 809,
   },
   social: {
     instagram: "https://instagram.com",

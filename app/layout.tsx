@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   metadataBase: new URL(siteConfig.url),
+  icons: {
+    icon: [{ url: siteConfig.logo.src, type: "image/png" }],
+    shortcut: [{ url: siteConfig.logo.src, type: "image/png" }],
+    apple: [{ url: siteConfig.logo.src, type: "image/png" }],
+  },
 };
 
 export default function RootLayout({

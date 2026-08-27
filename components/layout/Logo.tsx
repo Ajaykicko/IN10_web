@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 type LogoProps = {
   className?: string;
+  imageClassName?: string;
   onClick?: () => void;
 };
 
@@ -19,7 +20,7 @@ function LogoWordmark() {
   );
 }
 
-export function Logo({ className, onClick }: LogoProps) {
+export function Logo({ className, imageClassName, onClick }: LogoProps) {
   const [imageError, setImageError] = useState(false);
   const { src, alt, width, height } = siteConfig.logo;
 
@@ -36,7 +37,10 @@ export function Logo({ className, onClick }: LogoProps) {
           alt={alt}
           width={width}
           height={height}
-          className="h-8 w-auto max-w-[140px] object-contain object-left md:h-9 md:max-w-[160px]"
+          className={cn(
+            "h-8 w-auto max-w-[120px] object-contain object-left sm:max-w-[140px] md:h-9 md:max-w-[160px]",
+            imageClassName
+          )}
           priority
           onError={() => setImageError(true)}
         />

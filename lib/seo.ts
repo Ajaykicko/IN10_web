@@ -45,6 +45,7 @@ export function organizationJsonLd() {
     description: siteConfig.description,
     email: siteConfig.email,
     telephone: siteConfig.phone,
+    logo: `${siteConfig.url}${siteConfig.logo.src}`,
     address: {
       "@type": "PostalAddress",
       addressLocality: siteConfig.location,
